@@ -33,9 +33,7 @@ Son kurulum EXE'si proje altında benzersiz bir test klasörüne sessizce kuruld
 - `dist/3MFSTL-Kaynak-1.0.0.zip`: kaynaklar, testler, örnek model, derleme/kurulum betikleri ve belgeler.
 - `dist/SHA256SUMS.txt`: teslim dosyalarının sağlama toplamları.
 
-Bu kayıt hazırlanırken uygulama SHA-256: `2F68D8E434093C45D259CEDC5FCF565102EB3FD7DE7A8352B36AD0BDE13F8145`.
-
-Kurulum SHA-256: `CB0C987079E1F8BF1352E5914D97850C9EB3C2DFC0437FAC755F7F5177E88C78`.
+Güncel SHA-256 değerleri dağıtım klasöründeki `SHA256SUMS.txt` dosyasında yer alır.
 
 ## Kontrolün sınırları
 

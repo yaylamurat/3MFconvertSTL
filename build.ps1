@@ -24,6 +24,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Uygulama derlenemedi.' }
     Copy-Item -LiteralPath src\App.config -Destination dist\3MFSTL.exe.config -Force
     Copy-Item -LiteralPath README.md -Destination dist\KULLANIM.md -Force
+    Copy-Item -LiteralPath LICENSE,THIRD-PARTY-NOTICES.txt -Destination dist -Force
     if (-not $SkipTests) {
         & $compiler /nologo /codepage:65001 /utf8output /target:exe /platform:anycpu /optimize+ /win32manifest:src\app.manifest /win32icon:build\app.ico /out:build\ConverterTests.exe @references src\Converter.cs src\MainForm.cs tests\ConverterTests.cs
         if ($LASTEXITCODE -ne 0) { throw 'Testler derlenemedi.' }

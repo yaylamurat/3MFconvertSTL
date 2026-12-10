@@ -33,6 +33,8 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Source: "dist\3MFSTL.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "dist\3MFSTL.exe.config"; DestDir: "{app}"; Flags: ignoreversion
 Source: "dist\KULLANIM.md"; DestDir: "{app}"; Flags: ignoreversion
+Source: "LICENSE"; DestDir: "{app}"; Flags: ignoreversion
+Source: "THIRD-PARTY-NOTICES.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "samples\20mm-kup.3mf"; DestDir: "{app}\Ornekler"; Flags: ignoreversion
 
 [Icons]

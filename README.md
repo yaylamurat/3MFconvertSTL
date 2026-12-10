@@ -44,3 +44,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1 -SkipInstaller
 Ölçü, dönüşüm ve paket okuma uygulaması [3MF Core şartnamesi](https://github.com/3MFConsortium/spec_core/blob/master/3MF%20Core%20Specification.md) ile [Production uzantısını](https://github.com/3MFConsortium/spec_production/blob/master/3MF%20Production%20Extension.md) temel alır. Bu program resmî 3MF uygunluk sertifikasına sahip değildir. Kurulum derlemesi için [ISCC belgeleri](https://jrsoftware.org/inno-setup/documentation/topic_compilercmdline.htm) esas alınmıştır.
 
 `samples/20mm-kup.3mf` kapalı, 12 üçgenli 20 × 20 × 20 mm kontrol modelidir. Testler bağımsız STL okuyucusuyla boyut, üçgen sayısı, yön ve dosya yapısını kontrol eder. Ayrıntılı doğrulama kaydı kaynak paketindeki `DOGRULAMA.md` içindedir.
+
+## Lisans
+
+Uygulama MIT lisansıyla dağıtılır. Kurulum motoru Inno Setup lisansına tabidir. Dağıtım dosyalarına [MIT lisans metni](LICENSE) ve [Inno Setup bildirimi](THIRD-PARTY-NOTICES.txt) eklenir.

@@ -1,0 +1,9 @@
+Inno Setup
+
+The Windows installer uses the Inno Setup installation engine under the Inno
+Setup License. The MIT license in LICENSE applies to the 3MFSTL application.
+
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+https://jrsoftware.org/
+https://github.com/jrsoftware/issrc/blob/is-7_1_1/license.txt

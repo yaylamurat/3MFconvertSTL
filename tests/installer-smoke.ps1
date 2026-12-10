@@ -14,6 +14,11 @@ try {
     foreach ($file in @('3MFSTL.exe','3MFSTL.exe.config','KULLANIM.md','Ornekler\20mm-kup.3mf','unins000.exe')) {
         if (-not (Test-Path -LiteralPath (Join-Path $testDir $file))) { throw "Missing file: $file" }
     }
+    foreach ($notice in @('LICENSE','THIRD-PARTY-NOTICES.txt')) {
+        $installedNotice = Get-FileHash -LiteralPath (Join-Path $testDir $notice)
+        $sourceNotice = Get-FileHash -LiteralPath $notice
+        if ($installedNotice.Hash -ne $sourceNotice.Hash) { throw "Installed notice differs from source: $notice" }
+    }
     if ((Get-FileHash -LiteralPath (Join-Path $testDir '3MFSTL.exe')).Hash -ne (Get-FileHash -LiteralPath 'dist\3MFSTL.exe').Hash) { throw 'Installed EXE differs from release.' }
     $app = Start-Process -FilePath (Join-Path $testDir '3MFSTL.exe') -WindowStyle Hidden -PassThru
     if (-not $app.WaitForInputIdle(10000)) { throw 'Application did not become idle.' }
